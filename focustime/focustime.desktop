@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=FocusTime
+Comment=Stay focused and block distracting websites.
+Exec=/home/hunter/focustime/.venv/bin/python3 -m focustime
+Icon=/home/hunter/focustime/assets/icon.png
+Path=/home/hunter/focustime
+Terminal=false
+Type=Application
+Categories=Utility;Office;
